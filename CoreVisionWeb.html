@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CoreVision Games</title>
+    <style>
+        html { scroll-behavior: smooth; }
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            background: linear-gradient(135deg, #000000 0%, #1a1a1a 50%, #000000 100%);
+            min-height: 100vh;
+            font-family: 'Arial', sans-serif;
+            color: #ffffff;
+            overflow-y: auto;
+            padding-bottom: 80px;
+        }
+        
+        .container {
+            position: relative;
+            text-align: center;
+        }
+        
+        .abstract-shape {
+            position: absolute;
+            border: 3px solid #ffffff;
+            opacity: 0.3;
+        }
+        
+        .circle {
+            width: 300px;
+            height: 300px;
+            border-radius: 50%;
+            top: -100px;
+            left: -100px;
+            animation: float 6s ease-in-out infinite;
+        }
+        
+        .square {
+            width: 200px;
+            height: 200px;
+            bottom: -50px;
+            right: -75px;
+            animation: rotate 8s linear infinite;
+        }
+        
+        .triangle {
+            width: 0;
+            height: 0;
+            border-left: 100px solid transparent;
+            border-right: 100px solid transparent;
+            border-bottom: 173px solid #ffffff;
+            opacity: 0.2;
+            top: 50%;
+            right: 10%;
+            animation: float 7s ease-in-out infinite;
+        }
+        
+        h1 {
+            font-size: 5em;
+            color: #ffffff;
+            font-weight: bold;
+            letter-spacing: 8px;
+            text-shadow: 0 0 30px rgba(255, 255, 255, 0.5);
+            position: relative;
+            z-index: 10;
+            animation: blink 3s ease-in-out infinite;
+        }
+
+        /* Navigation button */
+        .nav {
+            position: fixed;
+            top: 20px;
+            right: 20px;
+            z-index: 60;
+        }
+
+        .nav .btn {
+            display: inline-block;
+            background: rgba(255,255,255,0.06);
+            color: #fff;
+            padding: 10px 16px;
+            border-radius: 8px;
+            border: 1px solid rgba(255,255,255,0.12);
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        .games-section {
+            padding: 60px 20px;
+            text-align: center;
+        }
+
+        .games {
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+            margin-top: 20px;
+            flex-wrap: wrap;
+        }
+
+        .game-card {
+            background: rgba(255,255,255,0.03);
+            padding: 20px;
+            border-radius: 10px;
+            width: 200px;
+            border: 1px solid rgba(255,255,255,0.06);
+        }
+
+        .game-card h3 {
+            margin-bottom: 12px;
+            font-size: 1.2em;
+        }
+
+        .download {
+            display: inline-block;
+            margin-top: 8px;
+            color: #66ccff;
+            text-decoration: none;
+        }
+
+        .discord-name {
+            color: #9b59b6;
+            font-weight: 800;
+            font-size: 1.1em;
+            margin-top: 6px;
+            display: inline-block;
+        }
+        
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(30px); }
+        }
+        
+        @keyframes rotate {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+        
+        @keyframes blink {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0.7; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="abstract-shape circle"></div>
+        <div class="abstract-shape square"></div>
+        <div class="abstract-shape triangle"></div>
+        <h1>KrabyxGG Studio</h1>
+    </div>
+    <div class="nav">
+        <a class="btn" href="#juegos">Juegos</a>
+    </div>
+
+    <main>
+        <section id="juegos" class="games-section">
+            <h2>Juegos</h2>
+            <div class="games">
+                <div class="game-card">
+                    <h3>Geometry Dash</h3>
+                    <img src="https://upload.wikimedia.org/wikipedia/en/0/03/Geometry_Dash_logo.png" alt="Geometry Dash logo" style="max-width:100%; height:auto; margin-bottom:10px;" />
+                    <a class="download" href="https://www.mediafire.com/file/vzfc6m31vvo3tyz/Geometry-Dash-2.2081.rar/file" target="_blank" rel="noopener">Descarga</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="discord" style="padding:40px; text-align:center; color:#ffffff;">
+            <h2>Discord</h2>
+            <p class="discord-name">Krabbyx</p>
+        </section>
+    </main>
+</body>
+</html>
